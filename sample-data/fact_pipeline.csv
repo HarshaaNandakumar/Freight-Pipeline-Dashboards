@@ -1,0 +1,51 @@
+OpportunityID,CustomerID,OwnerID,Vertical,Lane,RevenuePotential,Volume,ConversionStage,LastUpdated
+1,10,1,Hightech,[Origin] → USA,520245.0,44,Converted,2026-02-02
+2,20,10,Chemicals,Fareast,1186037.0,15,Next week,2026-02-09
+3,12,4,Engineering,[Origin] → USA,1048870.0,43,Quoted,2026-02-20
+4,4,10,Machinery,Fareast,2471526.0,3,Next week,2026-03-09
+5,24,4,Electronics,Fareast,1316798.0,27,Quoted,2026-03-20
+6,5,8,Leather,[Origin] → USA,1262662.0,17,1 month,2026-02-09
+7,10,10,Leather,Various → [Origin],755664.0,5,Quoted,2026-02-12
+8,8,10,Hightech,US / Middleeast,725757.0,26,Converted,2026-03-16
+9,18,1,Chemicals,US / Middleeast,1041960.0,44,Nominated,2026-02-23
+10,13,10,Leather,Various → [Origin],1044771.0,31,Converted,2026-02-21
+11,29,8,Leather,US,1006713.0,41,1 month,2026-02-02
+12,23,5,Hightech,Various → [Origin],849443.0,3,Nominated,2026-03-01
+13,4,1,Engineering,[Origin] → Various,644104.0,24,Next week,2026-03-06
+14,19,10,Auto Parts,Singapore → [Origin],1016891.0,32,Next week,2026-03-06
+15,9,1,Leather,Fareast / Europe (alt),720736.0,16,Nominated,2026-03-26
+16,22,5,Metal,US / Middleeast,184770.0,18,Quoted,2026-03-25
+17,28,7,Electronics,Fareast / Europe (alt),2104261.0,39,Converted,2026-03-29
+18,26,5,Engineering,[Origin] → Various,1201769.0,14,Converted,2026-02-07
+19,25,8,Engineering,Fareast / Europe (alt),1238274.0,15,Nominated,2026-02-11
+20,5,8,Machinery,[Origin] → USA,2646015.0,10,Quoted,2026-02-26
+21,9,4,Electronics,China → [Origin],829508.0,23,Quoted,2026-02-23
+22,11,1,Auto Parts,[Origin] → USA,173359.0,27,Next week,2026-03-25
+23,24,1,Chemicals,HKG → [Origin],1189224.0,33,Next week,2026-03-26
+24,15,8,Engineering,[Origin] → China,1118140.0,43,Next week,2026-03-13
+25,15,10,Machinery,[Origin] → China,2996467.0,26,1 month,2026-02-17
+26,4,7,Chemicals,Fareast / Europe,1358973.0,21,Next week,2026-03-23
+27,3,4,Pharma,Rotterdam,633266.0,39,Next week,2026-03-14
+28,15,8,Solar,Singapore → [Origin],238850.0,45,Converted,2026-02-06
+29,21,10,Metal,Fareast / Europe (alt),702098.0,15,1 month,2026-03-11
+30,27,7,Hightech,Singapore → [Origin],2324031.0,21,1 month,2026-03-12
+31,22,5,Leather,[Origin] → Various,1061549.0,31,Converted,2026-03-27
+32,27,1,Electronics,Singapore → [Origin],741411.0,24,Quoted,2026-02-25
+33,2,8,Metal,Rotterdam,1038019.0,27,Nominated,2026-02-05
+34,22,7,Machinery,Fareast,2001025.0,23,Converted,2026-02-24
+35,17,4,Auto Parts,[Origin] → Germany,413943.0,7,Nominated,2026-02-06
+36,18,5,Electronics,[Origin] → USA,1935250.0,28,Next week,2026-02-11
+37,27,8,Solar,China → [Origin],952593.0,43,Nominated,2026-03-31
+38,6,5,Pharma,Rotterdam,591433.0,12,Quoted,2026-02-24
+39,22,7,Electronics,[Origin] → Various,2352423.0,2,Converted,2026-02-13
+40,17,4,Hightech,Singapore → [Origin],1634114.0,11,Nominated,2026-03-13
+41,24,5,Solar,Fareast / Europe,1336679.0,10,Quoted,2026-02-12
+42,20,1,Electronics,[Origin] → USA,1607782.0,28,1 month,2026-02-22
+43,15,7,Pharma,Fareast / Europe (alt),1156920.0,8,Nominated,2026-03-05
+44,4,5,Solar,[Origin] → Germany,837708.0,20,Converted,2026-03-18
+45,13,8,Machinery,China → [Origin],1011058.0,14,Quoted,2026-02-12
+46,9,5,Leather,Various → [Origin],110822.0,28,Quoted,2026-03-24
+47,13,8,Engineering,US / Middleeast,200906.0,3,1 month,2026-03-31
+48,15,1,Leather,Singapore → [Origin],902760.0,41,1 month,2026-03-14
+49,4,7,Machinery,Rotterdam,929683.0,40,1 month,2026-02-07
+50,23,5,Electronics,Singapore → [Origin],2611211.0,16,1 month,2026-02-23
